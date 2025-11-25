@@ -1,0 +1,19 @@
+wNuclear Setup
+
+
+Three Manufacturers at 125%
+75 EUCs per minute
+4.5 EIB per minute
+7.5 ECR per mintue
+
+75 EUCs are already taken care and is in full effect. I need the EIBs and the ECRs in production
+and then I will be able to begin making UFRs.
+
+Needed ECRs 7.5/min
+Stators 6 * 1.75 = 10.5
+Ai Limiter 4 * 1.75 = 7
+
+
+Needed EIBs 4.5/min 
+Steel Beam 24 * .75 = 18
+Concrete 30 * .75 = 22.5 
